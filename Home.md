@@ -1,1 +1,1 @@
-Welcome to the AEMQ-A2 wiki!
+Bienvenue dans le wiki de l'article 2 sur l'intelligence d'affaire de la revue Le Faisceau.
